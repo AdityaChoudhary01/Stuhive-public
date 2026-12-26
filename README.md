@@ -1,128 +1,135 @@
-# 📑 StuHive: The Cinematic Academic Discovery Engine
+# 📑 StuHive — The Unified Academic Discovery & Knowledge Network
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-15-000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Infrastructure-Cloudflare%20R2-f38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database-Azure%20Cosmos-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Platform-Web%20%26%20Mobile-6366f1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Android-Production%20APK-00C853?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/PWA-Installable-0ea5e9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Access-Free%20%26%20Creator%20Marketplace-8b5cf6?style=for-the-badge" />
 </p>
 
 <div align="center">
-  <h3><strong>Empowering students through decentralized, open-access knowledge sharing.</strong></h3>
-  <p>StuHive is a high-performance, cinematic academic library designed to transform static study materials into a dynamic, real-time discovery experience.</p>
-  
+  <h3><strong>Empowering students through fast, open-access knowledge sharing and creator-driven study resources.</strong></h3>
+  <p>StuHive is an all-in-one academic platform bringing together topper handwritten notes, university PYQs, curated study bundles, peer blogs, study roadmaps, exam & career alerts, and real-time student collaboration across Web and Android.</p>
+
   <a href="https://www.stuhive.in"><b>🌐 Live Website</b></a> •
-  <a href="https://www.stuhive.in/search"><b>🔍 Discovery Engine</b></a> •
-  <a href="https://www.stuhive.in/blogs"><b>✍️ Insights Blog</b></a> •
-  <a href="https://www.stuhive.in/supporters"><b>🏆 Wall of Fame</b></a>
+  <a href="https://www.stuhive.in/search"><b>🔍 Explore Library</b></a> •
+  <a href="https://www.stuhive.in/hub"><b>🏛️ Academic Hubs</b></a> •
+  <a href="https://www.stuhive.in/blogs"><b>✍️ Student Blogs</b></a> •
+  <a href="https://www.stuhive.in/updates"><b>📢 Exams & Jobs</b></a>
 </div>
 
 ---
 
-## 📱 The Mobile Experience (Native Power)
+## 📱 StuHive Mobile App (Android)
 
 > [!IMPORTANT]
-> **🚀 StuHive Android APK is now available for direct download!**
-> Experience the full power of the Hive with native performance, push notifications, and high-spec PDF rendering.
-> 
-> [<img src="https://img.shields.io/badge/Download-Android%20APK-00C853?style=for-the-badge&logo=android&logoColor=white" />](https://github.com/AdityaChoudhary01/Stuhive-public/releases/download/v1.1.0/StuHive.apk) *(Download the latest Production APK)*
+> **🚀 Download the Official StuHive Android App!**
+> Experience full StuHive parity on mobile with native gestures, smooth PDF reading, real-time chat, push notifications, and glassmorphic Light & Dark themes.
+>
+> [<img src="https://img.shields.io/badge/Download-Android%20APK-00C853?style=for-the-badge&logo=android&logoColor=white" />](https://github.com/AdityaChoudhary01/Stuhive-public/releases/latest) *(Get the latest release from GitHub Releases or via the in-site download popup on stuhive.in)*
 
-### 🌓 Cross-Platform Synergy
-- **Deep Linking**: Share a link on WhatsApp, and it opens the specific note instantly in the App.
-- **Biometric Ready**: Secure access to your academic wallet and purchased notes.
-- **Offline Sync**: Study your saved collections even without an active data connection.
+### ✨ Mobile Highlights
+- **Native PDF & Document Reader**: Pinch-to-zoom, zoom controls, page navigation, fullscreen reading mode, and fast preview pages.
+- **Smart Mobile Upload**: Storage-permission-aware document picker, multi-tier hub & subject selection, and automatic preview page generation before publishing.
+- **Real-Time Chat & Status-Bar Push Alerts**: Instant 1:1 peer messaging with delivery ticks, blue read receipts, emoji reactions, message edits/deletes, unread sync, user blocking, and Android status-bar notifications.
+- **Deep & Universal App Links**: Links to `stuhive.in` notes, blogs, bundles, hubs, exam updates, and user profiles open seamlessly inside the mobile app.
+- **Complete Feature Parity**: Browse feeds, search notes & bundles, manage your wallet & payouts, build study roadmaps, read/write blogs, view analytics, and manage your academic profile—all from your phone.
 
 ---
 
-## 🗺️ Live Platform Modules (Backlinks)
+## 🗺️ Live Platform Directory
 
-Explore the specialized sectors of the StuHive ecosystem:
-
-| Module | Core Functionality | Official Link |
+| Module | What It Offers | Live URL |
 | :--- | :--- | :--- |
-| **Academic Hubs** | Specialized pages for 500+ Universities & Boards. | [Visit Hubs](https://www.stuhive.in/hub) |
-| **Global Search** | Hyper-fast, relevance-based cross-platform search. | [Search Hive](https://www.stuhive.in/global-search) |
-| **Student Wallet** | Manage earnings from note sales and premium access. | [Go to Wallet](https://www.stuhive.in/wallet) |
-| **Leaderboard** | Real-time ranking of top contributors and educators. | [View Rankings](https://www.stuhive.in/leaderboard) |
-| **Legal Portal** | Industry-standard Privacy, Terms, and DMCA protocols. | [Legal Info](https://www.stuhive.in/privacy) |
+| **Library & Discovery** | Filterable archive of handwritten notes, PYQs, and guides. | [stuhive.in/search](https://www.stuhive.in/search) |
+| **Global Search** | Cross-platform search across notes, blogs, bundles, and creators. | [stuhive.in/global-search](https://www.stuhive.in/global-search) |
+| **Academic Hubs** | Structured hierarchy for Universities, Schools, Boards, and Exams. | [stuhive.in/hub](https://www.stuhive.in/hub) |
+| **Curated Bundles** | Free & premium multi-note collections and study archives. | [stuhive.in/shared-collections](https://www.stuhive.in/shared-collections) |
+| **Exams & Jobs Board** | Verified exam dates, admit cards, results, and career opportunities. | [stuhive.in/updates](https://www.stuhive.in/updates) |
+| **Study Roadmaps & Planner** | Structured learning paths, countdown timers, and progress tracking. | [stuhive.in/roadmaps](https://www.stuhive.in/roadmaps) |
+| **Student Blogs** | Peer tutorials, topper strategies, and academic experiences. | [stuhive.in/blogs](https://www.stuhive.in/blogs) |
+| **Note Requests** | Community board to request missing syllabus notes and PYQs. | [stuhive.in/requests](https://www.stuhive.in/requests) |
+| **Leaderboard & Hive Points** | Live contributor rankings, badges, and gamified reward milestones. | [stuhive.in/leaderboard](https://www.stuhive.in/leaderboard) |
+| **Creator Wallet & Analytics** | Track sales, 80/20 creator revenue splits, views, downloads, and payouts. | [stuhive.in/wallet](https://www.stuhive.in/wallet) |
+| **Wall of Fame & Donate** | Community donors, supporters showcase, and platform support. | [stuhive.in/supporters](https://www.stuhive.in/supporters) |
+| **Support & Legal Hub** | Contact desk, Privacy, Terms, Purchase, Verification, Copyright & DMCA. | [stuhive.in/contact](https://www.stuhive.in/contact) |
 
 ---
 
-## 🏗️ Technical Infrastructure (The Hardened Stack)
+## 🌟 Core Platform Features (Web & Mobile)
 
-StuHive is built using a **ruthless performance methodology**, optimized for maximum scale on free-tier infrastructure (Azure/Vercel).
+### 📚 Academic Vault & Curated Bundles
+- **Rich Note Discovery**: Search by university, course, subject, year, category, or keyword across free and premium study materials.
+- **Smart PDF Previews**: Inspect configurable sample pages before downloading or purchasing premium notes.
+- **Curated Collections & Bundles**: Organize free study materials into public collections or package premium creator notes into discounted study bundles.
+- **Saved Library & Bookmarks**: Save favorite notes with one tap and access purchased notes and bundles anytime in your personal library.
+- **5-Star Reviews & Quality Feedback**: Rate notes and blogs, read peer reviews, and help students find top-quality resources.
 
-### 🏎️ 1. Incremental Static Regeneration (ISR)
-We utilize **Next.js ISR** to serve content at the edge. 
-- **Latency**: Time-to-First-Byte (TTFB) is reduced to **<30ms**.
-- **Scale**: A single database request can serve **10,000+ users**, protecting our Azure Cosmos DB from connection exhaustion.
+### 🛡️ Lifetime Buyer Protection
+- **Guaranteed Student Access**: Once a student purchases a note or bundle, lifetime access is permanently preserved in their library.
+- **Archival Instead of Deletion**: Paid resources with active buyers cannot be abruptly deleted by authors; creators can **Archive** items to hide them from public hubs, feeds, and search while keeping existing buyers' access intact.
 
-### 🛡️ 2. Self-Healing Database Pattern
-Designed for the **Azure Cosmos DB vCore** ecosystem, our database layer features:
-- **Connection Heartbeats**: Automatic reconnection logic that handles `ECONNRESET` instantly.
-- **Optimized Pooling**: `maxPoolSize: 1` per serverless instance to maximize concurrent user capacity.
-- **ReadyState Guards**: Every query is gated by a connectivity check, ensuring 99.9% uptime.
+### 🏛️ Multi-Tier Academic Hubs
+- **Structured Taxonomy**: Navigate cleanly through **Institution / Exam → Course → Subject → Year** hubs.
+- **Dedicated Hub Pages**: Custom cover headers, topic filters, and curated sub-hubs tailored for universities, schools, and competitive exams.
 
-### 🔐 3. Intelligence Identity Layer
-- **Auth Caching**: Implemented a **10-second identity cache** for mobile API requests, reducing redundant database lookups by 60%.
-- **Secure Persistence**: Hybrid session management across Web (NextAuth) and Mobile (JWT/SecureStore).
+### 💬 Real-Time Peer Messaging & Notifications
+- **Live 1:1 Chat**: Real-time messaging synced across Web and Mobile with online presence and unread badges.
+- **Rich Chat Actions**: Single/double delivery ticks, instant blue read receipts, emoji reactions, message editing and deletion, conversation clearing/deletion, and user blocking.
+- **Unified Notification Center**: Real-time alerts for new followers, messages, reviews, purchases, and platform updates—supporting mark-as-read, mark-all-read, single delete, and clear-all controls.
 
----
+### 🗺️ Study Planner, Roadmaps & Gamification
+- **Custom Study Roadmaps**: Build step-by-step study plans by linking StuHive notes, blog guides, and external resources.
+- **Exam Countdown & Task Tracking**: Schedule study milestones, attach resources, and check off completed topics.
+- **Hive Points & Leaderboard**: Earn points for verified uploads, community help, and engagement to climb the live leaderboard.
+- **Verified Educators**: Faculty and verified educators earn dedicated verification badges and can manage curated student resources.
 
-## ✨ Key Features & Innovation
+### 💰 Creator Economy & Wallet
+- **Fair Creator Monetization**: Educators and top students can monetize original handwritten notes and bundles with an **80/20 creator revenue share**.
+- **Seamless Checkout**: Fast digital payments for unlocking individual premium notes or full bundles.
+- **Analytics & Payouts**: Real-time creator dashboard tracking gross earnings, net revenue, impressions, downloads, and withdrawal payout history.
 
-### 💬 Real-Time Mesh
-Powered by **Ably WebSockets**, our chat system features:
-- **Presence Tracking**: Real-time Online/Offline status indicators.
-- **Unread Counters**: Dynamic badges synchronized across all devices.
-- **Portal Rendering**: Chat dialogues occupy a separate DOM layer for 0% layout shift.
+### ✍️ Insights Blogs, Updates & Community Support
+- **Markdown Academic Blogging**: Write and format rich study guides with code blocks, tables, headings, related article suggestions, and peer comments.
+- **Exams & Jobs Board**: Stay updated with verified exam schedules, scholarships, internships, and job notifications.
+- **Newsletter & Release Alerts**: Subscribe to platform updates by interest category and receive important notices or Android app release updates directly on the homepage or app.
 
-### 📚 The Academic Vault
-- **Cloudflare R2**: Secure, s3-compatible storage with **Zero Egress Fees**, allowing unlimited downloads for students.
-- **Optimistic UI**: Notes are "saved" or "collected" instantly in the UI while the background syncs with the DB.
-
-### 🔍 Discovery Engine (High-Octane SEO)
-- **JSON-LD Injection**: Automated Schema.org schema for every note, blog, and university hub to secure Google Rich Snippets.
-- **Dynamic Meta Engine**: Scalable metadata generation that updates in real-time as your library grows.
-
----
-
-## 📂 Architecture Overview
-
-```text
-├── actions/             # Server Actions (Secure DB mutations)
-├── app/                 # Next.js 15 App Router (ISR Enabled)
-│   ├── (hub)/           # University Central Nervous System
-│   ├── (marketplace)/   # Note Discovery & Transactions
-│   └── api/mobile/      # Specialized High-Speed Mobile API
-├── components/          # Premium UI Layer (Shadcn + Framer)
-├── lib/                 # The Hardened DB & Auth Core
-├── public/              # Service Worker & PWA Assets
-└── models/              # Normalized MongoDB Schemas
-```
+### 🎨 User Experience & Accessibility
+- **Adaptive Light & Dark Themes**: Carefully tuned contrast, glassmorphic cards, smooth transitions, and matched loading skeletons on both Web and Mobile.
+- **Progressive Web App (PWA)**: Install StuHive directly from desktop or mobile browsers alongside the standalone Android APK.
+- **Rich Discovery & Sharing**: Clean share links and rich previews across WhatsApp, social platforms, and search engines.
 
 ---
 
-## 🌟 The 2026 Vision (Roadmap)
+## 🔒 Trust, Safety & Compliance
 
-- [x] **Project Genesis**: Next.js 15 & MongoDB Foundation.
-- [x] **Real-time Era**: Ably WebSocket Integration & Global Chat.
-- [x] **Native Launch**: Production-Grade Expo Android APK.
-- [x] **ISR Overhaul**: Blazing fast <30ms page loads.
-- [ ] **AI Note Architect**: Automated summarization of 100+ page PDFs.
-- [ ] **Decentralized Boards**: Student-governed moderation systems.
+- **Verified Creator & Identity Controls**: Account protection with Google Sign-In and email/password recovery flows.
+- **Copyright & DMCA Portal**: Dedicated web and mobile workflows at [stuhive.in/copyright](https://www.stuhive.in/copyright) and [stuhive.in/dmca](https://www.stuhive.in/dmca) for reporting intellectual property issues, alongside community abuse reporting.
+- **Clear Platform Policies**: Transparent [Privacy Policy](https://www.stuhive.in/privacy), [Terms of Service](https://www.stuhive.in/terms), [Premium Purchase Policy](https://www.stuhive.in/premium-purchase-policy), and [Verification Policy](https://www.stuhive.in/verification-policy).
 
 ---
 
-## 🤝 Contributing & Legal
+## 🛣️ Roadmap
 
-Contributions are what make the academic community incredible. If you have a suggestion, feel free to fork the repo and create a pull request.
+- [x] **Web Platform Launch**: Full-featured study notes library, academic hubs, blogs, and search discovery.
+- [x] **Real-Time Ecosystem**: Cross-platform peer messaging, read receipts, reactions, and push notifications.
+- [x] **Creator Commerce**: Paid notes, curated bundles, Lifetime Buyer Protection archival, wallet, and payouts.
+- [x] **Study Planner & Updates**: Interactive roadmaps, exam countdowns, student requests, and Exams/Jobs board.
+- [x] **Native Android App**: Production APK release with deep linking, native PDF reader, smart upload, and full web parity.
+- [ ] **AI Study Companion**: Smart summarization and interactive Q&A over uploaded study documents.
+- [ ] **Expanded Campus Chapters**: Deeper peer-moderated university communities and collaborative study groups.
 
-**Owner**: Aditya Choudhary  
-**License**: Distributed under the MIT License.  
-**Contact**: [support@stuhive.in](mailto:aadiwrld01@gmail.com)
+---
+
+## 🤝 Feedback, Support & Legal
+
+Have a feature idea, bug report, or partnership inquiry?
+- **Website Support**: [stuhive.in/contact](https://www.stuhive.in/contact)
+- **Email**: [aadiwrld01@gmail.com](mailto:aadiwrld01@gmail.com)
+- **Maintainer**: Aditya Choudhary
+- **License**: Distributed under the MIT License.
 
 <p align="center">
   <br />
-  <b>StuHive</b> — <i>Reinventing the way the world learns.</i>
+  <b>StuHive</b> — <i>Reinventing the way students learn and share knowledge.</i>
 </p>
