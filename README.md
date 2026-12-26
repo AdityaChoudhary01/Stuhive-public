@@ -125,7 +125,7 @@
 
 Have a feature idea, bug report, or partnership inquiry?
 - **Website Support**: [stuhive.in/contact](https://www.stuhive.in/contact)
-- **Email**: [aadiwrld01@gmail.com](mailto:aadiwrld01@gmail.com)
+- **Email**: [support@stuhive.in](mailto:support@stuhive.in)
 - **Maintainer**: Aditya Choudhary
 - **License**: Distributed under the MIT License.
 
